@@ -1,0 +1,305 @@
+body{
+  display:flexbox;
+  flex-direction:column;
+  margin-top: 0px;
+  padding: 0;
+  background-attachment: fixed;
+  width: 100%;
+  height: 100vh;
+  align-items: center;
+ color:black;
+}
+h1{
+  color:white
+}
+.login-container{
+
+  width: 100%;
+  height:100vh;
+}
+button{
+  color:white;
+  border-radius:5px;
+  padding:5px;
+  cursor:pointer;
+  background:#8c99b4;
+  border: none;
+  height:30px;
+  width:auto;
+  margin: 5px;
+  font-size: medium;
+}
+button + button{
+  margin-left: 5px;
+  margin-bottom: 5px;
+}
+table,tr,td,th{
+  border-collapse: collapse;
+  border: 2px solid #10024b;
+  padding: 5px;
+  width: auto;
+}
+th{
+  background-color:#66839c;
+  color: white;
+}
+input,textarea{
+  padding:8px;
+  border-radius: 10px;
+}
+.admin{
+  justify-content: center;
+  margin-left: 500px;
+  
+}
+.login {
+  justify-content: center;
+  align-items: center;
+  width: 380px;
+  height: 400px;
+  margin-bottom: 100px auto;
+ 
+  background: #f9f9f9;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  text-align: center;
+}
+
+.login h1 {
+  font-size: 24px;
+  color: #333;
+  margin-bottom: 20px;
+}
+
+.login form {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.login input {
+  width: 90%;
+  padding: 10px;
+  margin: 5px 0;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  font-size: 14px;
+  outline: none;
+}
+
+.login input:focus {
+  border-color: #007bff;
+}
+
+.login button {
+  width: 80px;
+  padding: 10px;
+  background: #007bff;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 16px;
+  margin-top: 10px;
+  transition: background 0.3s ease;
+}
+
+.login button:hover {
+  background: #0056b3;
+}
+
+.faculty{
+  justify-content: center;
+  margin-left: 500px;
+}
+.button-container {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  display: flex;
+  gap: 10px; /* Space between buttons */
+}
+button:hover {
+  background:#505050;
+}
+.student-login {
+  width: 300px;
+  margin: 50px auto;
+  padding: 20px;
+  background: #f9f9f9;
+  border-radius: 10px;
+  box-shadow: 0 16px 16px rgba(0, 0, 0, 0.1);
+  text-align: center;
+}
+
+.student-login h3 {
+  margin-bottom: 15px;
+  color: #333;
+  font-size: 20px;
+}
+
+.student-login input {
+  width: 90%;
+  padding: 10px;
+  margin: 5px 0;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  font-size: 14px;
+  outline: none;
+}
+
+.student-login input:focus {
+  border-color: #007bff;
+}
+
+.student-login button {
+  width: 100%;
+  padding: 10px;
+  background: #007bff;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 16px;
+  margin-top: 10px;
+  transition: background 0.3s ease;
+}
+
+.student-login button:hover {
+  background: #0056b3;
+}
+.admin-section{
+  border:2px solid black;
+  padding: 15px;
+    margin: 20px;
+    width: 500px;
+    justify-content: center;
+    align-items: center;
+    
+}
+ul {
+  list-style: none;
+  padding: 0;
+  width: 500px;
+}
+
+li {
+  border: 1px solid #ccc;
+  padding: 8px;
+  margin: 5px 0;
+  background: white;
+}
+h5{
+  color: #ee7a7a;
+}
+
+.leave-form-container {
+  max-width: 500px;
+  margin: 20px auto;
+  padding: 25px;
+  border: 1px solid #ddd;
+  border-radius: 12px;
+  background-color: #f9f9f9;
+  box-shadow: 0px 5px 10px rgba(0, 0, 0, 0.1);
+}
+
+.leave-form-container h2 {
+  text-align: center;
+  color: #333;
+}
+
+.leave-form-container form {
+  display: flex;
+  flex-direction: column;
+}
+
+.leave-form-container label {
+  font-weight: bold;
+  margin-bottom: 5px;
+}
+
+.leave-form-container input,
+.leave-form-container textarea {
+  width: 100%;
+  padding: 8px;
+  margin-bottom: 15px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  font-size: 16px;
+}
+
+.leave-form-container textarea {
+  resize: vertical;
+}
+
+.leave-form-container button {
+  background-color: #4caf50;
+  color: white;
+  padding: 10px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 16px;
+  transition: background 0.3s;
+}
+
+.leave-form-container button:hover {
+  background-color: #45a049;
+}
+
+.error-message {
+  color: red;
+  text-align: center;
+  margin-bottom: 10px;
+}
+.footerStyle {
+  background-color: "#333";
+  color: #fff;
+  padding: "20px 0";
+  text-align: center;
+  margin-top: 50px;
+};
+
+.footerContent {
+  display: flex;
+  justify-content: space-around;
+  flex-wrap:wrap;
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 10px
+};
+
+.footerColumn {
+  flex: 1;
+  min-width: 250px;
+  padding: 10px;
+};
+
+.linkList  {
+  list-style: none;
+  padding: 0;
+  text-align: center
+};
+
+.linkStyle  {
+  color: #ffcc00;
+  text-decoration: none;
+};
+
+.socialIcons  {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  margin-top:10px;
+};
+
+.iconStyle {
+  color: #ffcc00;
+  font-size: 24px;
+  text-decoration: none;
+};
+.copyrightStyle {
+  margin-top: 15px;
+  border-top: 1px solid #555;
+  padding: 10px 0;
+};
